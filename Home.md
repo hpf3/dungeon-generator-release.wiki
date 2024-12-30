@@ -1,0 +1,1 @@
+Welcome to the dungeon-generator-release wiki!
