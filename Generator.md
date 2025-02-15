@@ -42,6 +42,7 @@ All of the generator’s settings appear on the left side of the screen. You can
 ### 8. Allow Looping
 - Lets the Generator form loops (i.e., cards connecting back to existing cards).  
 - This adds another collision check step, so it may slow down generation a bit.
+> cards that are perfect squares with centered connections are vastly more likely to form loops since it means they are more likely to actually align with an existing card
 
 ### 9. Dynamic Card Weight
 - Dynamically adjusts card selection weights based on factors like:  
@@ -126,7 +127,7 @@ The Generator proceeds in iterative “cycles,” as follows:
    - Once per “normal” cycle, update the UI and render a frame.
 
 ### Finalization
-When the Generator has **no** open connections left (i.e., step 1 finds no valid card) or the **max number of tries** has been reached:
+When the Generator has **no** open connections left (i.e., step 1 finds no valid card):
 
 1. Check whether the **Min Maze Size** is satisfied.  
    - If not, and if you still have tries left, pick a dead-end according to **Expand From Farthest**, remove it, increment the tries counter, and return to doing cycles.
