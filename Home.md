@@ -1,7 +1,7 @@
 # introduction
 Welcome to the Dungeon Generator wiki!
 
-this project is a hoby project of mine that started from wanting to try and digitize the systems and rules for some of the deck/card based dungeons out there and eventually it morphed into being a more general room-based dungeon generator.
+this project is a hobby project of mine that started from wanting to try and digitize the systems and rules for some of the deck/card based dungeons out there and eventually it morphed into being a more general room-based dungeon generator.
 
 ## features:
 - use the built-in packs or create your own, asset packs are collections of images and points that define what a card looks like and where it can be connected to.
