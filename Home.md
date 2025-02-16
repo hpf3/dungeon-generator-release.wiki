@@ -25,6 +25,6 @@ this wiki will sometimes refer to either `user://` or "the user folder", the pro
 
 
 ## TOC:
-- [Asset Manager](./AssetManager.md)
-- [Asset Editor](./AssetEditor.md)
-- [Generator](./Generator.md)
+- [Asset Manager](./AssetManager)
+- [Asset Editor](./AssetEditor)
+- [Generator](./Generator)
