@@ -27,7 +27,7 @@ While the general layout and appearance match the Asset Manager, here are the ke
 
 ### 4. Cell Size
 - The **Cell Size** field is purely informational.  
-- Once the generator finishes creating a dungeon, you can use a slider to scale the entire dungeon (i.e., effectively resize the final image). The Cell Size is multiplied by that scale value to show a new reference dimension so you can keep track of how large each “grid cell” is in your final output, ie. a 60px cell size will be shown as 30px when the `Card Size` is set to 50%
+- Once the generator finishes creating a dungeon, you can use a slider to scale the entire dungeon (i.e., effectively resize the final image). The Cell Size is multiplied by that scale value to show how large each “grid cell” is in your final output, ie. a 60px cell size will be shown as 30px when the `Card Size` is set to 50%
 
 ### 5. Card Editing
 ![example of the card editor](./images/CardEditor.png)
